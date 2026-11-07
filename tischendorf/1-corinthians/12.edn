@@ -1,0 +1,553 @@
+{:verses
+ {1
+  [["Περὶ" "ku"]
+   ["δὲ" "naye"]
+   ["τῶν" "[ak.]"]
+   ["πνευματικῶν," "eby'omwoyo"]
+   ["ἀδελφοί," "bammwe"]
+   ["οὐ" "si"]
+   ["θέλω" "njagala"]
+   ["ὑμᾶς" "mmwe"]
+   ["ἀγνοεῖν." "okutamanya"]],
+  2
+  [["οἴδατε" "mumanyi"]
+   ["ὅτι" "nga"]
+   ["ὅτε" "bwe"]
+   ["ἔθνη" "amawanga"]
+   ["ἦτε" "mwe kyali"]
+   ["πρὸς" "ku"]
+   ["τὰ" "[ak.]"]
+   ["εἴδωλα" "ebifaananyi"]
+   ["τὰ" "[ak.]"]
+   ["ἄφωνα" "ebitalina ddoboozi"]
+   ["ὡς" "nga"]
+   ["ἂν" "bwe"]
+   ["ἤγεσθε" "mwalungibwamu"]
+   ["ἀπαγόμενοι." "ng'addibwamu"]],
+  3
+  [["διὸ" "ky'olwawo"]
+   ["γνωρίζω" "mbammanyiza"]
+   ["ὑμῖν" "mmwe"]
+   ["ὅτι" "nga"]
+   ["οὐδεὶς" "tewali muntu"]
+   ["ἐν" "mu"]
+   ["πνεύματι" "Omwoyo"]
+   ["θεοῦ" "wa Katonda"]
+   ["λαλῶν" "ayogera"]
+   ["λέγει," "agamba nti"]
+   ["ἀνάθεμα" "ekitali kya kuzirika"]
+   ["Ἰησοῦς," "Yesu"]
+   ["καὶ" "era tewali ayinza"]
+   ["οὐδεὶς" "tewali muntu"]
+   ["δύναται" "asobola"]
+   ["εἰπεῖν," "okwogera nti"]
+   ["κύριος" "Mukama"]
+   ["Ἰησοῦς," "Yesu"]
+   ["εἰ" "bwe"]
+   ["μὴ" "talii"]
+   ["ἐν" "mu"]
+   ["πνεύματι" "Omwoyo"]
+   ["ἁγίῳ." "Omutukuvu"]],
+  4
+  [["Διαιρέσεις" "Obutabagana"]
+   ["δὲ" "naye"]
+   ["χαρισμάτων" "bw'ebirabo"]
+   ["εἰσίν," "waliwo"]
+   ["τὸ" "[ak.]"]
+   ["δὲ" "naye"]
+   ["αὐτὸ" "ennyini"]
+   ["πνεῦμα·" "Omwoyo"]],
+  5
+  [["καὶ" "era"]
+   ["διαιρέσεις" "obutabagana"]
+   ["διακονιῶν" "bw'obukugu"]
+   ["εἰσιν," "waliwo"]
+   ["καὶ" "era"]
+   ["ὁ" "[ak.]"]
+   ["αὐτὸς" "ennyini"]
+   ["κύριος·" "Mukama"]],
+  6
+  [["καὶ" "era"]
+   ["διαιρέσεις" "obutabagana"]
+   ["ἐνεργημάτων" "bw'ebikolwa"]
+   ["εἰσίν," "waliwo"]
+   ["ὁ" "[ak.]"]
+   ["δὲ" "naye"]
+   ["αὐτὸς" "ennyini"]
+   ["θεός," "Katonda"]
+   ["ὁ" "[ak.]"]
+   ["ἐνεργῶν" "akola"]
+   ["τὰ" "[ak.]"]
+   ["πάντα" "byonna"]
+   ["ἐν" "mu"]
+   ["πᾶσιν." "byonna"]],
+  7
+  [["ἑκάστῳ" "omu buli omu"]
+   ["δὲ" "naye"]
+   ["δίδοται" "uliweebwa"]
+   ["ἡ" "[ak.]"]
+   ["φανέρωσις" "okulagibwa"]
+   ["τοῦ" "[ak.]"]
+   ["πνεύματος" "kw'Omwoyo"]
+   ["πρὸς" "ku"]
+   ["τὸ" "[ak.]"]
+   ["συμφέρον." "eky'okugasa"]],
+  8
+  [["ᾧ" "omu"]
+   ["μὲν" "ddala"]
+   ["γὰρ" "kubanga"]
+   ["διὰ" "okuyita"]
+   ["τοῦ" "[ak.]"]
+   ["πνεύματος" "kw'Omwoyo"]
+   ["δίδοται" "eweebwa"]
+   ["λόγος" "ekigambo"]
+   ["σοφίας," "ky'amagezi"]
+   ["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["λόγος" "ekigambo"]
+   ["γνώσεως" "ky'okumanya"]
+   ["κατὰ" "mu"]
+   ["τὸ" "[ak.]"]
+   ["αὐτὸ" "kennyini"]
+   ["πνεῦμα," "Omwoyo"]],
+  9
+  [["ἑτέρῳ" "omulala"]
+   ["πίστις" "okukkiriza"]
+   ["ἐν" "mu"]
+   ["τῷ" "[ak.]"]
+   ["αὐτῷ" "kennyini"]
+   ["πνεύματι," "Omwoyo"]
+   ["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["χαρίσματα" "ebirabo"]
+   ["ἰαμάτων" "by'okufuka"]
+   ["ἐν" "mu"]
+   ["τῷ" "[ak.]"]
+   ["ἑνὶ" "kimu"]
+   ["πνεύματι," "Omwoyo"]],
+  10
+  [["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["ἐνεργήματα" "ebikolwa"]
+   ["δυνάμεων," "by'obuyinza"]
+   ["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["προφητεία," "ennabbi"]
+   ["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["διάκρισις" "okwawula"]
+   ["πνευμάτων," "kw'emiwoyo"]
+   ["ἑτέρῳ" "omulala"]
+   ["γένη" "ebika"]
+   ["γλωσσῶν," "by'ennimi"]
+   ["ἄλλῳ" "omulala"]
+   ["δὲ" "naye"]
+   ["ἑρμηνεία" "okuvvuunula"]
+   ["γλωσσῶν·" "kw'ennimi"]],
+  11
+  [["πάντα" "byonna"]
+   ["δὲ" "naye"]
+   ["ταῦτα" "bino"]
+   ["ἐνεργεῖ" "akikola"]
+   ["τὸ" "[ak.]"]
+   ["ἓν" "kimu"]
+   ["καὶ" "era"]
+   ["τὸ" "[ak.]"]
+   ["αὐτὸ" "kennyini"]
+   ["πνεῦμα," "Omwoyo"]
+   ["διαιροῦν" "akabawa"]
+   ["ἰδίᾳ" "eky'ennyini"]
+   ["ἑκάστῳ" "omu buli omu"]
+   ["καθὼς" "bwe"]
+   ["βούλεται." "yetaaga"]],
+  12
+  [["Καθάπερ" "nga bwe kiba"]
+   ["γὰρ" "kubanga"]
+   ["τὸ" "[ak.]"]
+   ["σῶμα" "omubiri"]
+   ["ἕν" "kimu"]
+   ["ἐστιν" "kiri"]
+   ["καὶ" "era"]
+   ["μέλη" "bitundu by'omubiri"]
+   ["πολλὰ" "byingi"]
+   ["ἔχει," "gulina"]
+   ["πάντα" "byonna"]
+   ["δὲ" "naye"]
+   ["τὰ" "[ak.]"]
+   ["μέλη" "bitundu by'omubiri"]
+   ["τοῦ" "[ak.]"]
+   ["σώματος" "gw'omubiri"]
+   ["πολλὰ" "byingi"]
+   ["ὄντα" "ng'ebyo"]
+   ["ἕν" "kimu"]
+   ["ἐστιν" "kiri"]
+   ["σῶμα," "omubiri"]
+   ["οὕτως" "bwe kityo"]
+   ["καὶ" "era"]
+   ["ὁ" "[ak.]"]
+   ["Χριστός·" "Kristo"]],
+  13
+  [["καὶ" "era"]
+   ["γὰρ" "kubanga"]
+   ["ἐν" "mu"]
+   ["ἑνὶ" "kimu"]
+   ["πνεύματι" "Omwoyo"]
+   ["ἡμεῖς" "ffe"]
+   ["πάντες" "abonna"]
+   ["εἰς" "mu"]
+   ["ἓν" "kimu"]
+   ["σῶμα" "omubiri"]
+   ["ἐβαπτίσθημεν," "twabatizibwa"]
+   ["εἴτε" "oba"]
+   ["Ἰουδαῖοι" "abayudaaya"]
+   ["εἴτε" "oba"]
+   ["Ἕλληνες," "Abayonaani"]
+   ["εἴτε" "oba"]
+   ["δοῦλοι" "abaddu"]
+   ["εἴτε" "oba"]
+   ["ἐλεύθεροι," "ab'eddembe"]
+   ["καὶ" "era"]
+   ["πάντες" "abonna"]
+   ["ἓν" "kimu"]
+   ["πνεῦμα" "Omwoyo"]
+   ["ἐποτίσθημεν." "twanywebwa"]],
+  14
+  [["καὶ" "era"]
+   ["γὰρ" "kubanga"]
+   ["τὸ" "[ak.]"]
+   ["σῶμα" "omubiri"]
+   ["οὐκ" "si"]
+   ["ἔστιν" "kiri"]
+   ["ἓν" "kimu"]
+   ["μέλος" "kitundu"]
+   ["ἀλλὰ" "wabula"]
+   ["πολλά." "byingi"]],
+  15
+  [["ἐὰν" "bwe"]
+   ["εἴπῃ" "kinagamba"]
+   ["ὁ" "[ak.]"]
+   ["πούς," "olugulu"]
+   ["ὅτι" "nti"]
+   ["οὐκ" "si"]
+   ["εἰμὶ" "nze"]
+   ["χείρ," "omukono"]
+   ["οὐκ" "si"]
+   ["εἰμὶ" "nze"]
+   ["ἐκ" "mu"]
+   ["τοῦ" "[ak.]"]
+   ["σώματος," "gw'omubiri"]
+   ["οὐ" "ssi"]
+   ["παρὰ" "olw'ekyo"]
+   ["τοῦτο" "ekyo"]
+   ["οὐκ" "si"]
+   ["ἔστιν" "kiri"]
+   ["ἐκ" "mu"]
+   ["τοῦ" "[ak.]"]
+   ["σώματος·" "gw'omubiri"]],
+  16
+  [["καὶ" "era"]
+   ["ἐὰν" "bwe"]
+   ["εἴπῃ" "kinagamba"]
+   ["τὸ" "[ak.]"]
+   ["οὖς," "okuva"]
+   ["ὅτι" "nti"]
+   ["οὐκ" "si"]
+   ["εἰμὶ" "nze"]
+   ["ὀφθαλμός," "liiso"]
+   ["οὐκ" "si"]
+   ["εἰμὶ" "nze"]
+   ["ἐκ" "mu"]
+   ["τοῦ" "[ak.]"]
+   ["σώματος," "gw'omubiri"]
+   ["οὐ" "ssi"]
+   ["παρὰ" "olw'ekyo"]
+   ["τοῦτο" "ekyo"]
+   ["οὐκ" "si"]
+   ["ἔστιν" "kiri"]
+   ["ἐκ" "mu"]
+   ["τοῦ" "[ak.]"]
+   ["σώματος·" "gw'omubiri"]],
+  17
+  [["εἰ" "wekiba"]
+   ["ὅλον" "wona"]
+   ["τὸ" "[ak.]"]
+   ["σῶμα" "omubiri"]
+   ["ὀφθαλμός," "liiso"]
+   ["ποῦ" "wa"]
+   ["ἡ" "[ak.]"]
+   ["ἀκοή;" "okuwulira"]
+   ["εἰ" "wekiba"]
+   ["ὅλον" "wona"]
+   ["ἀκοή," "okuwulira"]
+   ["ποῦ" "wa"]
+   ["ἡ" "[ak.]"]
+   ["ὄσφρησις;" "okufuuwa"]],
+  18
+  [["νυνὶ" "kati"]
+   ["δὲ" "naye"]
+   ["ὁ" "[ak.]"]
+   ["θεὸς" "Katonda"]
+   ["ἔθετο" "yateeka"]
+   ["τὰ" "[ak.]"]
+   ["μέλη," "bitundu by'omubiri"]
+   ["ἓν" "kimu"]
+   ["ἕκαστον" "buli kimu"]
+   ["αὐτῶν," "byabyo"]
+   ["ἐν" "mu"]
+   ["τῷ" "[ak.]"]
+   ["σώματι" "omubiri"]
+   ["καθὼς" "nga bwe"]
+   ["ἠθέλησεν." "yagadde"]],
+  19
+  [["εἰ" "wekiba"]
+   ["δὲ" "naye"]
+   ["ἦν" "kibaddemu"]
+   ["τὰ" "[ak.]"]
+   ["πάντα" "byonna"]
+   ["ἓν" "kimu"]
+   ["μέλος," "kitundu"]
+   ["ποῦ" "wa"]
+   ["τὸ" "[ak.]"]
+   ["σῶμα;" "omubiri"]],
+  20
+  [["νῦν" "kati"]
+   ["δὲ" "naye"]
+   ["πολλὰ" "byingi"]
+   ["μὲν" "mazima"]
+   ["μέλη," "bitundu"]
+   ["ἓν" "kimu"]
+   ["δὲ" "naye"]
+   ["σῶμα." "omubiri"]],
+  21
+  [["οὐ" "si"]
+   ["δύναται" "tasobola"]
+   ["δὲ" "naye"]
+   ["ὁ" "[ak.]"]
+   ["ὀφθαλμὸς" "eriiso"]
+   ["εἰπεῖν" "okwogera"]
+   ["τῇ" "[ak.]"]
+   ["χειρί," "omukono"]
+   ["χρείαν" "kwetaaga"]
+   ["σου" "wo"]
+   ["οὐκ" "si"]
+   ["ἔχω," "nnyinza"]
+   ["ἢ" "oba"]
+   ["πάλιν" "nate"]
+   ["ἡ" "[ak.]"]
+   ["κεφαλὴ" "mutwe"]
+   ["τοῖς" "[ak.]"]
+   ["ποσίν," "ebigulu"]
+   ["χρείαν" "kwetaaga"]
+   ["ὑμῶν" "mmwe"]
+   ["οὐκ" "si"]
+   ["ἔχω·" "nnyinza"]],
+  22
+  [["ἀλλὰ" "wabula"]
+   ["πολλῷ" "okusinga"]
+   ["μᾶλλον" "okusinga"]
+   ["τὰ" "[ak.]"]
+   ["δοκοῦντα" "ebirabika"]
+   ["μέλη" "ebitundu"]
+   ["τοῦ" "bya"]
+   ["σώματος" "omubiri"]
+   ["ἀσθενέστερα" "ebirina obunafu"]
+   ["ὑπάρχειν" "okuba"]
+   ["ἀναγκαῖά" "byetagisa"]
+   ["ἐστιν," "biri"]],
+  23
+  [["καὶ" "era"]
+   ["ἃ" "ebyo"]
+   ["δοκοῦμεν" "tulowooza"]
+   ["ἀτιμότερα" "ebitafa kitiibwa"]
+   ["εἶναι" "okuba"]
+   ["τοῦ" "bya"]
+   ["σώματος," "omubiri"]
+   ["τούτοις" "bisobozesa"]
+   ["τιμὴν" "ekitiibwa"]
+   ["περισσοτέραν" "ekisinga"]
+   ["περιτίθεμεν," "tukweekawo"]
+   ["καὶ" "era"]
+   ["τὰ" "[ak.]"]
+   ["ἀσχήμονα" "ebitafuna kye kaamufu"]
+   ["ἡμῶν" "gyaffe"]
+   ["εὐσχημοσύνην" "obwanaluma"]
+   ["περισσοτέραν" "obusinga"]
+   ["ἔχει," "kilina"]],
+  24
+  [["τὰ" "[ak.]"]
+   ["δὲ" "naye"]
+   ["εὐσχήμονα" "ebirina obwanaluma"]
+   ["ἡμῶν" "gyaffe"]
+   ["οὐ" "si"]
+   ["χρείαν" "kwetaaga"]
+   ["ἔχει." "kilina"]
+   ["ἀλλὰ" "wabula"]
+   ["ὁ" "[ak.]"]
+   ["θεὸς" "Katonda"]
+   ["συνεκέρασεν" "yagattira wamu"]
+   ["τὸ" "[ak.]"]
+   ["σῶμα," "omubiri"]
+   ["τῷ" "eriiro"]
+   ["ὑστερουμένῳ" "eririna obutono"]
+   ["περισσοτέραν" "okusinga"]
+   ["δοὺς" "awa"]
+   ["τιμήν," "ekitiibwa"]],
+  25
+  [["ἵνα" "ebbumba"]
+   ["μὴ" "tebiba"]
+   ["ᾖ" "kiba"]
+   ["σχίσματα" "emirwattu"]
+   ["ἐν" "mu"]
+   ["τῷ" "omubiri"]
+   ["σώματι," "gwo"]
+   ["ἀλλὰ" "naye"]
+   ["τὸ" "[ak.]"]
+   ["αὐτὸ" "lituufu"]
+   ["ὑπὲρ" "ku lwa"]
+   ["ἀλλήλων" "bamu"]
+   ["μεριμνῶσιν" "okwetegereza"]
+   ["τὰ" "[ak.]"]
+   ["μέλη." "ebitundu"]],
+  26
+  [["καὶ" "era"]
+   ["εἴτε" "bwe kiba"]
+   ["πάσχει" "kilumwa"]
+   ["ἓν" "kimu"]
+   ["μέλος," "ekitundu"]
+   ["συνπάσχει" "buli kitundu kirumwa nako"]
+   ["πάντα" "byonna"]
+   ["τὰ" "[ak.]"]
+   ["μέλη·" "ebitundu"]
+   ["εἴτε" "bwe kiba"]
+   ["δοξάζεται" "kitukuza"]
+   ["μέλος," "ekitundu"]
+   ["συνχαίρει" "buli kitundu kirina essanyu nako"]
+   ["πάντα" "byonna"]
+   ["τὰ" "[ak.]"]
+   ["μέλη." "ebitundu"]],
+  27
+  [["ὑμεῖς" "mmwe"]
+   ["δέ" "naye"]
+   ["ἐστε" "muli"]
+   ["σῶμα" "omubiri"]
+   ["Χριστοῦ" "wa Kristo"]
+   ["καὶ" "era"]
+   ["μέλη" "ebitundu"]
+   ["ἐκ" "okuva mu"]
+   ["μέρους." "kitundu"]],
+  28
+  [["καὶ" "era"]
+   ["οὓς" "abo"]
+   ["μὲν" "mmwe"]
+   ["ἔθετο" "yateeka"]
+   ["ὁ" "[ak.]"]
+   ["θεὸς" "Katonda"]
+   ["ἐν" "mu"]
+   ["τῇ" "[ak.]"]
+   ["ἐκκλησίᾳ" "ekklezia"]
+   ["πρῶτον" "kusooka"]
+   ["ἀποστόλους," "abatume"]
+   ["δεύτερον" "mu bbiri"]
+   ["προφήτας," "banabbi"]
+   ["τρίτον" "mu ssatu"]
+   ["διδασκάλους," "abasomesa"]
+   ["ἔπειτα" "oluvannyuma"]
+   ["δυνάμεις," "obuyinza"]
+   ["ἔπειτα" "oluvannyuma"]
+   ["χαρίσματα" "emikisa"]
+   ["ἰαμάτων," "gy'okukuuma"]
+   ["ἀντιλήμψεις," "obuyambi"]
+   ["κυβερνήσεις," "obukulembeze"]
+   ["γένη" "ebika"]
+   ["γλωσσῶν." "by'ennimi"]],
+  29
+  [["μὴ" "mbu"]
+   ["πάντες" "bonna"]
+   ["ἀπόστολοι;" "abatume"]
+   ["μὴ" "mbu"]
+   ["πάντες" "bonna"]
+   ["προφῆται;" "banabbi"]
+   ["μὴ" "mbu"]
+   ["πάντες" "bonna"]
+   ["διδάσκαλοι;" "abasomesa"]
+   ["μὴ" "mbu"]
+   ["πάντες" "bonna"]
+   ["δυνάμεις;" "bakola obuyinza"]],
+  30
+  [["μὴ" "ssebo si bwe"]
+   ["πάντες" "bonna"]
+   ["χαρίσματα" "emikutu"]
+   ["ἔχουσιν" "babyetoolodde"]
+   ["ἰαμάτων;" "gy'okwokyamu"]
+   ["μὴ" "si bwe"]
+   ["πάντες" "bonna"]
+   ["γλώσσαις" "ennimi"]
+   ["λαλοῦσιν;" "bogera"]
+   ["μὴ" "si bwe"]
+   ["πάντες" "bonna"]
+   ["διερμηνεύουσιν;" "bavvuunula"]],
+  31
+  [["ζηλοῦτε" "mwagale nnyo"]
+   ["δὲ" "naye"]
+   ["τὰ" "[ak.]"]
+   ["χαρίσματα" "emikutu"]
+   ["τὰ" "[ak.]"]
+   ["μείζονα." "egisinga obunene"]
+   ["καὶ" "era"]
+   ["ἔτι" "n'okusingawo"]
+   ["καθ'" "ng'oyita mu"]
+   ["ὑπερβολὴν" "okwewaggula"]
+   ["ὁδὸν" "kkubo"]
+   ["ὑμῖν" "mmwe"]
+   ["δείκνυμι." "nkulaga"]]},
+ :book :1-corinthians,
+ :state :generated,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :lang :lg,
+ :chapter 12,
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[ak.]",
+   :folded 34}],
+ :receipts
+ {7 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  1 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z"},
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :model "glm-5.3"}

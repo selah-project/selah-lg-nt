@@ -1,0 +1,254 @@
+{:lang :lg,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "eky'okwesigwa"]
+   ["ὁ" "⟨omul.⟩"]
+   ["λόγος·" "ekigambo"]
+   ["εἴ" "bwe kiba"]
+   ["τις" "oyo"]
+   ["ἐπισκοπῆς" "kw'okulabirira"]
+   ["ὀρέγεται," "n'agolooma"]
+   ["καλοῦ" "ekirungi"]
+   ["ἔργου" "omulimu"]
+   ["ἐπιθυμεῖ." "ayagala"]],
+  2
+  [["δεῖ" "kyetagisa"]
+   ["οὖν" "kale"]
+   ["τὸν" "⟨omul.⟩"]
+   ["ἐπίσκοπον" "omulabirizi"]
+   ["ἀνεπίλημπτον" "ataliibaddibwako"]
+   ["εἶναι," "okubeera"]
+   ["μιᾶς" "emu"]
+   ["γυναικὸς" "omukyala"]
+   ["ἄνδρα," "omusajja"]
+   ["νηφάλιον," "atamira"]
+   ["σώφρονα," "omwesigire mu mulengera"]
+   ["κόσμιον," "owa mulembe"]
+   ["φιλόξενον," "mwaniriza"]
+   ["διδακτικόν," "omwegesa"]],
+  3
+  [["μὴ" "tali"]
+   ["πάροινον," "omunywi omungi w'omwenge"]
+   ["μὴ" "tali"]
+   ["πλήκτην," "omukubi"]
+   ["ἀλλὰ" "wabula"]
+   ["ἐπιεικῆ," "omusaasizi"]
+   ["ἄμαχον," "otalwana"]
+   ["ἀφιλάργυρον," "tagolerwa ssente"]],
+  4
+  [["τοῦ" "⟨omul.⟩"]
+   ["ἰδίου" "omwene"]
+   ["οἴκου" "enju"]
+   ["καλῶς" "bulungi"]
+   ["προϊστάμενον," "ng'akulembera"]
+   ["τέκνα" "abaana"]
+   ["ἔχοντα" "ng'alina"]
+   ["ἐν" "mu"]
+   ["ὑποταγῇ" "okugobeezibwa"]
+   ["μετὰ" "ne"]
+   ["πάσης" "yonna"]
+   ["σεμνότητος·" "ekitiibwa"]],
+  5
+  [["εἰ" "bwe kiba"]
+   ["δέ" "naye"]
+   ["τις" "oyo"]
+   ["τοῦ" "⟨omul.⟩"]
+   ["ἰδίου" "omwene"]
+   ["οἴκου" "enju"]
+   ["προστῆναι" "okukulembera"]
+   ["οὐκ" "teli"]
+   ["οἶδεν," "amanyi"]
+   ["πῶς" "bulungi"]
+   ["ἐκκλησίας" "ekkanisa"]
+   ["θεοῦ" "wa Katonda"]
+   ["ἐπιμελήσεται;" "alirabirira"]],
+  6
+  [["μὴ" "tali"]
+   ["νεόφυτον," "omupya mu kukiriza"]
+   ["ἵνα" "mpu"]
+   ["μὴ" "tali"]
+   ["τυφωθεὶς" "n'afuuka omwewuunyi"]
+   ["εἰς" "mu"]
+   ["κρίμα" "ekibonerezo"]
+   ["ἐμπέσῃ" "agwe"]
+   ["τοῦ" "⟨omul.⟩"]
+   ["διαβόλου." "wa Sitane"]],
+  7
+  [["δεῖ" "kyetagisa"]
+   ["δὲ" "naye"]
+   ["καὶ" "era"]
+   ["μαρτυρίαν" "obujulizi"]
+   ["καλὴν" "obulungi"]
+   ["ἔχειν" "okuba n'obwo"]
+   ["ἀπὸ" "okuva"]
+   ["τῶν" "⟨omul.⟩"]
+   ["ἔξωθεν," "ebweru"]
+   ["ἵνα" "mpu"]
+   ["μὴ" "tali"]
+   ["εἰς" "mu"]
+   ["ὀνειδισμὸν" "okuswaza"]
+   ["ἐμπέσῃ" "agwe"]
+   ["καὶ" "era"]
+   ["παγίδα" "omuteego"]
+   ["τοῦ" "⟨omul.⟩"]
+   ["διαβόλου." "wa Sitane"]],
+  8
+  [["διακόνους" "abaweereza"]
+   ["ὡσαύτως" "bwe battya"]
+   ["σεμνούς," "ab'ekitiibwa"]
+   ["μὴ" "teli"]
+   ["διλόγους," "ab'omulomo bubiri"]
+   ["μὴ" "teli"]
+   ["οἴνῳ" "omwenge"]
+   ["πολλῷ" "omungi"]
+   ["προσέχοντας," "ab'eesudde"]
+   ["μὴ" "teli"]
+   ["αἰσχροκερδεῖς," "ab'okwepipa ssente"]],
+  9
+  [["ἔχοντας" "ng'abalina"]
+   ["τὸ" "⟨omul.⟩"]
+   ["μυστήριον" "ekyama"]
+   ["τῆς" "⟨omul.⟩"]
+   ["πίστεως" "obukkiriza"]
+   ["ἐν" "mu"]
+   ["καθαρᾷ" "omutukuvu"]
+   ["συνειδήσει." "endowooza y'omunda"]],
+  10
+  [["καὶ" "era"]
+   ["οὗτοι" "bano"]
+   ["δὲ" "naye"]
+   ["δοκιμαζέσθωσαν" "bagezesebwe"]
+   ["πρῶτον," "n'okusooka"]
+   ["εἶτα" "oluvannyuma"]
+   ["διακονείτωσαν" "bakole obuweereza"]
+   ["ἀνέγκλητοι" "abataliibaddibwako"]
+   ["ὄντες." "ng'bali"]],
+  11
+  [["γυναῖκας" "abakazi"]
+   ["ὡσαύτως" "bwe battya"]
+   ["σεμνάς," "ab'ekitiibwa"]
+   ["μὴ" "teli"]
+   ["διαβόλους," "abasambaza obubi"]
+   ["νηφαλίους," "ab'amagezi"]
+   ["πιστὰς" "ab'esigika"]
+   ["ἐν" "mu"]
+   ["πᾶσιν." "byonna"]],
+  12
+  [["διάκονοι" "abaweereza"]
+   ["ἔστωσαν" "babeere"]
+   ["μιᾶς" "emu"]
+   ["γυναικὸς" "omukyala"]
+   ["ἄνδρες," "abasajja"]
+   ["τέκνων" "abaana"]
+   ["καλῶς" "bulungi"]
+   ["προϊστάμενοι" "ng'abakulembera"]
+   ["καὶ" "era"]
+   ["τῶν" "⟨omul.⟩"]
+   ["ἰδίων" "omwene"]
+   ["οἴκων·" "amaka"]],
+  13
+  [["οἱ" "[ak.]"]
+   ["γὰρ" "kubanga"]
+   ["καλῶς" "bulungi"]
+   ["διακονήσαντες" "abaweerezza"]
+   ["βαθμὸν" "eddaala"]
+   ["ἑαυτοῖς" "ku bo bokka"]
+   ["καλὸν" "eddala kirungi"]
+   ["περιποιοῦνται" "bifuna"]
+   ["καὶ" "era"]
+   ["πολλὴν" "nnyingi"]
+   ["παρρησίαν" "obuwazi"]
+   ["ἐν" "mu"]
+   ["πίστει" "okukkiriza"]
+   ["τῇ" "[ak.]"]
+   ["ἐν" "mu"]
+   ["Χριστῷ" "Kristo"]
+   ["Ἰησοῦ." "Yesu"]],
+  14
+  [["Ταῦτά" "Bino"]
+   ["σοι" "ku ggwe"]
+   ["γράφω," "ndiwandiika"]
+   ["ἐλπίζων" "nga nsuubira"]
+   ["ἐλθεῖν" "okujja"]
+   ["πρὸς" "eri"]
+   ["σὲ" "ggwe"]
+   ["τάχιον·" "mangu okusingawo"]],
+  15
+  [["ἐὰν" "bwe"]
+   ["δὲ" "naye"]
+   ["βραδύνω," "nindiza"]
+   ["ἵνα" "ndeke"]
+   ["εἰδῇς" "omanye"]
+   ["πῶς" "ngeri ki"]
+   ["δεῖ" "kyetaagisa"]
+   ["ἐν" "mu"]
+   ["οἴκῳ" "ennyumba"]
+   ["θεοῦ" "Katonda"]
+   ["ἀναστρέφεσθαι," "okwetambulizaamu"]
+   ["ἥτις" "eri"]
+   ["ἐστὶν" "eri"]
+   ["ἐκκλησία" "ekkanisa"]
+   ["θεοῦ" "Katonda"]
+   ["ζῶντος," "omulamu"]
+   ["στῦλος" "omudaaki"]
+   ["καὶ" "era"]
+   ["ἑδραίωμα" "omusingi"]
+   ["τῆς" "[ak.]"]
+   ["ἀληθείας." "obutuufu"]],
+  16
+  [["καὶ" "era"]
+   ["ὁμολογουμένως" "mu kw'okukkizibwa"]
+   ["μέγα" "ekinuufu"]
+   ["ἐστὶν" "kiri"]
+   ["τὸ" "[ak.]"]
+   ["τῆς" "[ak.]"]
+   ["εὐσεβείας" "obulamu obw'okwagala Katonda"]
+   ["μυστήριον·" "ekyekweesa"]
+   ["ὃς" "oyo"]
+   ["ἐφανερώθη" "yalabikira"]
+   ["ἐν" "mu"]
+   ["σαρκί," "omubiri"]
+   ["ἐδικαιώθη" "yalungamizibwa"]
+   ["ἐν" "mu"]
+   ["πνεύματι," "Omwoyo"]
+   ["ὤφθη" "yaalabibwa"]
+   ["ἀγγέλοις," "malayika"]
+   ["ἐκηρύχθη" "yaabuulibwa"]
+   ["ἐν" "mu"]
+   ["ἔθνεσιν," "amawanga"]
+   ["ἐπιστεύθη" "yakkiribwa"]
+   ["ἐν" "mu"]
+   ["κόσμῳ," "ensi"]
+   ["ἀνελήμφθη" "yatwalibwa mu ggulu"]
+   ["ἐν" "mu"]
+   ["δόξῃ." "ekitiibwa"]]}}
